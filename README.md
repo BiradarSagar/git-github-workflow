@@ -10,6 +10,7 @@ It includes branching, commits, merging and conflict resolution.
 
 
 
-This project demonstrates practical Git and Github operation.
+This project demonstrates advanced Git and DevOps operations.
+
 Created by sagar
 
