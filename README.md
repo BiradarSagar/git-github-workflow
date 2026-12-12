@@ -4,7 +4,7 @@ About This Project
 
 
 
-This project demonstrates practical Git and GitHub operations.
+This project demonstrates Git collaboration and teamwork.
 
 It includes branching, commits, merging and conflict resolution.
 
